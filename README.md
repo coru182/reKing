@@ -36,10 +36,25 @@
 > Please don't use this project with pirated copies of the game.
 
 <p align="center">
-  <img src="docs/media/level.jpg" alt="A hobbit level: a ruined stone hall, orcs, and the HUD with the portrait, the life bar and the ring" width="100%">
-  <br>
-  <sub>Captured on a PS5 at 3840x2160.</sub>
+  <img src="docs/media/level.jpg" alt="Gandalf among soldiers at the broken wall of Helm's Deep, with the HUD: the portrait, the life bar and the ring" width="100%">
 </p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/gandalf.jpg" alt="Gandalf raises the staff in a blaze of white light"><br><sub>Helm's Deep.</sub></td>
+    <td width="50%"><img src="docs/media/climb.jpg" alt="Gandalf climbs a ladder as the wall comes down; the prompt reads L2, Climb"><br><sub>PlayStation buttons in every prompt.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/media/characters.jpg" alt="Character select: Aragorn, with Legolas behind"><br><sub>Choosing a character.</sub></td>
+    <td width="50%"><img src="docs/media/levels.jpg" alt="Level select: Helm's Deep, the path of the wizard"><br><sub>Choosing a level.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/media/results.jpg" alt="The mission's results: Gandalf, level 1, 476 experience points"><br><sub>The end of a mission.</sub></td>
+    <td width="50%"><img src="docs/media/settings.jpg" alt="The settings menu, on its Picture page"><br><sub>The settings menu (L3 + R3).</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Captured on a PS5 at 3840x2160.</sub></p>
 
 ## What it is
 
@@ -183,7 +198,8 @@ python3 tools/mkart.py my-icon.jpg my-background.png art/                # optio
 ./build-ps5.sh package
 ```
 
-`art/` is left out of git; `build-ps5.sh` puts its `icon0.png`, `pic0.dds` and `pic1.dds` in the app.
+`art/` is left out of git; `build-ps5.sh` puts its `icon0.png`, `pic0.dds` and `pic1.dds` in the app. A `name.txt` there
+sets the name under the tile.
 
 The loading help screen's controller can be your own picture too: a front view of a controller on a white or
 transparent background, cut out and placed where the Xbox one was, with the same teal glow.
