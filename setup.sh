@@ -37,7 +37,8 @@ pin() {
         { git -C "$dir" fetch --quiet origin && git -C "$dir" checkout --quiet --detach "$3"; }
 }
 mkdir -p "$DEPS"
-pin Athelas https://github.com/Shagg88/Athelas.git f16c73e5ec248c9e9a5b3f1f0707c527e3719c7a          # 1.8.2
+# Shagg88/Athelas is no longer on GitHub; this archive copy has the same commit (git checks it by its hash)
+pin Athelas https://github.com/vcheckk-archive/Athelas.git f16c73e5ec248c9e9a5b3f1f0707c527e3719c7a # 1.8.2
 pin glslang https://github.com/KhronosGroup/glslang.git 8a85691a0740d390761a1008b4696f57facd02c4      # 15.4.0
 pin imgui https://github.com/ocornut/imgui.git 8199457a7d9e453f8d3d9cadc14683fb54a858b5              # v1.91.0
 pin tomlplusplus https://github.com/marzer/tomlplusplus.git 30172438cee64926dc41fdd9c11fb3ba5b2ba9de # v3.4.0

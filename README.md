@@ -211,7 +211,8 @@ the PS5 toolchain isn't kept yet. "Only the PS5 toolchain" prepares that part wi
 
 ### How it fits together
 
-- [Athelas](https://github.com/Shagg88/Athelas) 1.8.2 by Shagg: The Return of the King's Xbox port (its hooks,
+- [Athelas](https://github.com/Shagg88/Athelas) 1.8.2 by Shagg (no longer on GitHub; `setup.sh` uses an
+  [archive copy](https://github.com/vcheckk-archive/Athelas) at the same commit): The Return of the King's Xbox port (its hooks,
   settings, menus, fonts, button pictures) and the SDK it ships, built on
   [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Recomp) by TGP482 (the recompiler and the Xbox runtime: kernel,
   Direct3D 8 on Vulkan, DirectSound).
